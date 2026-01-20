@@ -438,17 +438,6 @@ ArXiv Sanity
   - [GitHub Pages](https://pages.github.com/)
   - [简历模板](https://novoresume.com/)
 
-pip镜像：
-清华大学开源软件镜像站：pip install -i https://pypi.tuna.tsinghua.edu.cn/simple some-package
-阿里云开源镜像站： pip install -i http://mirrors.aliyun.com/pypi/simple/ some-package
 
-
-1.创建虚拟环境
-conda create  -p ./pytorch  python=3.10
-
-2.jupyter
-安装jupyter：conda install jupyter
-启动jupyter：jupyter notebook
-更新jupyter：conda update jupyter
 
 
