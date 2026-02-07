@@ -1,6 +1,8 @@
-import matplotlib.pyplot as plt
-import numpy as np
 
-a = np.ones((4,1))
+import torch
+# In[73]:
+a = torch.ones(3, 2)
 print(a)
-print(a.T)
+
+print(a)
+print(b)
