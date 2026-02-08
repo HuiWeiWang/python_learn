@@ -1,9 +1,9 @@
 import torch
 
 from SelfAttention_v2 import SelfAttention_v2
-from SelfAttention_v1 import SelfAttention_v1
 from CausalAttention import CausalAttention
 from MultiHeadAtteionWrapper import MultiHeadAttentionWrapper
+from code.simpleLLM.framework.MultiHeadAttention import MultiHeadAttention
 
 torch.manual_seed(789)
 inputs = torch.tensor(
@@ -67,5 +67,15 @@ mha = MultiHeadAttentionWrapper(
 )
 context_vecs = mha(batch)
 
+# print(context_vecs)
+# print("context_vecs.shape:", context_vecs.shape)
+
+#高性能多头注意力机制
+
+torch.manual_seed(123)
+batch_size, context_length, d_in = batch.shape
+d_out = 2
+mha = MultiHeadAttention(d_in, d_out, context_length, 0.0, num_heads=2)
+context_vecs = mha(batch)
 print(context_vecs)
 print("context_vecs.shape:", context_vecs.shape)
